@@ -1,0 +1,97 @@
+bin
+obj
+obj-wsl
+bin-wsl
+classic_bin
+classic_obj
+*.dll
+*.mdb
+*.exe
+*.log
+*.userprefs
+*.suo
+*.snupkg
+_docs.xml
+UpgradeLog*
+docs/*.xml
+.nuspec/*.nupkg
+*UpgradeReport*
+*.user
+*.DS_Store
+*.ide
+.vs
+*.designer.cs
+*project.lock.json
+!*ControlResources*.designer.cs
+!*Resources.Designer.cs
+!*ErrorMessages.Designer.cs
+!Gtk4.Forms.VSTemplate/**/*.designer.cs
+!NuGet.exe
+*test-results*
+*/PerfLogs/*
+*.sap
+/packages
+!.xamarin-component/**
+*.xam
+Components/
+!GooglePlayServices/**
+.irb-history
+screenshot_*
+!Gtk4.Forms.Addin/libs/**
+!Gtk4.Forms.Addin/Packages/Gtk4.Forms.*.nupkg
+*.remove
+*/.metadata/*
+AndroidNative/FormsViewGroup/gen/com/xamarin/formsviewgroup/R.java
+AndroidNative/FormsViewGroup/gen/com/xamarin/formsviewgroup/BuildConfig.java
+*.psess
+TestResults/
+Gtk4.Forms.UITest.Validator/UITestCoverage/index.html
+!Gtk4.Forms.UITest.TestCloud/test-cloud.exe
+Gtk4.Forms.ControlGallery.Windows/AppPackages/
+Gtk4.Forms.ControlGallery.WindowsPhone/AppPackages/
+Gtk4.Forms.ControlGallery.WindowsUniversal/AppPackages/
+Gtk4.Forms.ControlGallery.WindowsUniversal/BundleArtifacts/
+Gtk4.Forms.Controls/secrets.txt
+Gtk4.Forms.Controls/controlgallery.config
+Gtk4.Forms.ControlGallery.Android/Properties/MapsKey.cs
+*.tss
+*.bak
+AndroidNative/local.properties
+AndroidNative/FormsViewGroup/build/
+AndroidNative/build/
+AndroidNative/.gradle/
+AndroidNative/gradlew
+AndroidNative/gradlew.bat
+!EmbeddingTestBeds/Embedding.iOS/*.designer.cs
+*.nupkg
+# ...except the vendored GtkSharp4 wrapper packages, a committed local feed for CI and fresh
+# clones (the GTK 4 binding is not on nuget.org). See NuGet.config and build/gtksharp4-packages/.
+!build/gtksharp4-packages/*.nupkg
+*.pdb
+# temporary vim files
+*.swp
+tools/
+!tools/mdoc/**/*
+caketools/
+*.binlog
+.ionide/**
+/.nuspec
+.Gtk4FormsVersionFile.txt
+.idea
+Visual Studio 2019/**
+TestResult.xml
+build/packages
+WriteDevopsVariables.csproj
+!Microsoft.VisualStudio.DesignTools.Extensibility.dll
+# Build tasks published for in-tree consumption (see Directory.Build.props)
+artifacts/
+
+# Gtk4.Wpf markup-compiler generated sources (emitted under obj at build time)
+/.claude/*.lock
+/.claude/samples*
+/.claude/lane*
+/.claude/*gate*
+Debug
+/Space Invaders Game WPF MOO ICT/bin/Debug/
+/Space Invaders Game WPF MOO ICT/obj/Debug/
+/Space Invaders Game WPF MOO ICT/bin/Debug/Space Invaders Game WPF MOO ICT.pdb
