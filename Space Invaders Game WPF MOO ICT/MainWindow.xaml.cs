@@ -209,7 +209,8 @@ namespace Space_Invaders_Game_WPF_MOO_ICT
 
             if (e.Key == Key.Enter && gameOver == true)
             {
-                System.Diagnostics.Process.Start(Application.ResourceAssembly.Location);
+                // On .NET, Assembly.Location is the .dll; ProcessPath is the executable that is running.
+                System.Diagnostics.Process.Start(Environment.ProcessPath);
                 Application.Current.Shutdown();
             }
 
